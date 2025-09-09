@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sree Devi | Portfolio</title>
+
+<style>
+
+* {
+
+margin: 0;
+
+padding: 0;
+
+box-sizing: border-box;
+
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body {
+
+line-height: 1.6;
+
+background: #f9f9f9;
+
+color: #333;
+
+}
+
+nav {
+
+display: flex;
+
+justify-content: space-between;
+
+align-items: center;
+
+padding: 15px 50px;
+
+background: #222;
+
+color: #fff;
+
+}
+
+nav h1 {
+
+font-size: 20px;
+
+}
+
+nav ul {
+
+display: flex;
+
+list-style: none;
+
+}
+
+nav ul li {
+
+margin-left: 20px;
+
+}
+
+nav ul li a {
+
+text-decoration: none;
+
+color: #fff;
+
+font-weight: bold;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+text-align: center;
+
+padding: 50px 20px;
+
+background: linear-gradient(90deg, #00c6ff, #0072ff);
+
+color: white;
+
+}
+
+.hero img {
+
+width: 140px;
+
+height: 140px;
+
+border-radius: 50%;
+
+margin-bottom: 20px;
+
+border: 4px solid white;
+
+object-fit: cover;
+
+}
+
+.hero h1 {
+
+margin-bottom: 10px;
+
+}
+
+.hero p {
+
+margin-bottom: 20px;
+
+}
+
+.hero button {
+
+background: orange;
+
+color: white;
+
+padding: 10px 20px;
+
+border: none;
+
+border-radius: 20px;
+
+font-size: 16px;
+
+cursor: pointer;
+
+}
+
+/* About Section */
+
+.about {
+
+text-align: center;
+
+padding: 40px 20px;
+
+max-width: 800px;
+
+margin: auto;
+
+}
+
+.about h2 {
+
+margin-bottom: 15px;
+
+}
+
+/* Projects Section */
+
+.projects {
+
+padding: 40px 20px;
+
+text-align: center;
+
+}
+
+.projects h2 {
+
+margin-bottom: 20px;
+
+}
+
+.project-list {
+
+display: flex;
+
+justify-content: center;
+
+flex-wrap: wrap;
+
+gap: 20px;
+
+}
+
+.project {
+
+background: white;
+
+padding: 20px;
+
+width: 250px;
+
+border-radius: 10px;
+
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+.project h3 {
+
+margin-bottom: 10px;
+
+}
+
+.project p {
+
+font-size: 14px;
+
+margin-bottom: 15px;
+
+}
+
+.project button {
+
+background: #0072ff;
+
+color: white;
+
+padding: 8px 12px;
+
+border: none;
+
+margin: 5px;
+
+border-radius: 6px;
+
+cursor: pointer;
+
+}
+
+/* Contact Section */
+
+.contact {
+
+text-align: center;
+
+padding: 40px 20px;
+
+}
+
+.contact form {
+
+max-width: 500px;
+
+margin: auto;
+
+}
+
+.contact input,
+
+.contact textarea {
+
+width: 100%;
+
+padding: 12px;
+
+margin: 10px 0;
+
+border-radius: 5px;
+
+border: 1px solid #ccc;
+
+}
+
+.contact button {
+
+background: green;
+
+color: white;
+
+padding: 12px 20px;
+
+border: none;
+
+border-radius: 5px;
+
+cursor: pointer;
+
+}
+
+footer {
+
+text-align: center;
+
+padding: 20px;
+
+background: #222;
+
+color: white;
+
+margin-top: 30px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<h1>My Portfolio</h1>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#projects">Projects</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<!-- Your photo as profile picture --><a href="https://ibb.co/HfMQgBwK"><img src="https://i.ibb.co/7dTFyjMS/sree.jpg" alt="sree" border="0"></a>
+
+<h1>Hello, I'm Sree Devi.G</h1>
+
+<p>Web Developer | Designer | Student</p>
+
+<button>View My Work</button>
+
+</section>
+
+<!-- About Section -->
+
+<section id="about" class="about">
+
+<h2>About Me</h2>
+
+<p>
+
+I am passionate about building creative websites using HTML, CSS, and JavaScript.
+
+This digital portfolio is a showcase of my skills, projects, and achievements.
+
+</p>
+
+</section>
+
+<!-- Projects Section -->
+
+<section id="projects" class="projects">
+
+<h2>My Projects</h2>
+
+<div class="project-list">
+
+<div class="project">
+
+<h3>Personal Portfolio</h3>
+
+<p>A personal website to showcase my skills, projects, and contact details.</p>
+
+<button>View Demo</button>
+
+<button>View Code</button>
+
+</div>
+
+<div class="project">
+
+<h3>Weather App</h3>
+
+<p>Real-time weather application using OpenWeather API and JavaScript.</p>
+
+<button>View Demo</button>
+
+<button>View Code</button>
+
+</div>
+
+<div class="project">
+
+<h3>Online Quiz</h3>
+
+<p>A quiz app with multiple-choice questions and score tracking.</p>
+
+<button>View Demo</button>
+
+<button>View Code</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact Section -->
+
+<section id="contact" class="contact">
+
+<h2>Contact Me</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+© 2025 Sree Devi| All Rights Reserved
+
+</footer>
+
+</body>
+
+</html><!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sree Devi | Portfolio</title>
+
+<style>
+
+* {
+
+margin: 0;
+
+padding: 0;
+
+box-sizing: border-box;
+
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body {
+
+line-height: 1.6;
+
+background: #f9f9f9;
+
+color: #333;
+
+}
+
+nav {
+
+display: flex;
+
+justify-content: space-between;
+
+align-items: center;
+
+padding: 15px 50px;
+
+background: #222;
+
+color: #fff;
+
+}
+
+nav h1 {
+
+font-size: 20px;
+
+}
+
+nav ul {
+
+display: flex;
+
+list-style: none;
+
+}
+
+nav ul li {
+
+margin-left: 20px;
+
+}
+
+nav ul li a {
+
+text-decoration: none;
+
+color: #fff;
+
+font-weight: bold;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+text-align: center;
+
+padding: 50px 20px;
+
+background: linear-gradient(90deg, #00c6ff, #0072ff);
+
+color: white;
+
+}
+
+.hero img {
+
+width: 140px;
+
+height: 140px;
+
+border-radius: 50%;
+
+margin-bottom: 20px;
+
+border: 4px solid white;
+
+object-fit: cover;
+
+}
+
+.hero h1 {
+
+margin-bottom: 10px;
+
+}
+
+.hero p {
+
+margin-bottom: 20px;
+
+}
+
+.hero button {
+
+background: orange;
+
+color: white;
+
+padding: 10px 20px;
+
+border: none;
+
+border-radius: 20px;
+
+font-size: 16px;
+
+cursor: pointer;
+
+}
+
+/* About Section */
+
+.about {
+
+text-align: center;
+
+padding: 40px 20px;
+
+max-width: 800px;
+
+margin: auto;
+
+}
+
+.about h2 {
+
+margin-bottom: 15px;
+
+}
+
+/* Projects Section */
+
+.projects {
+
+padding: 40px 20px;
+
+text-align: center;
+
+}
+
+.projects h2 {
+
+margin-bottom: 20px;
+
+}
+
+.project-list {
+
+display: flex;
+
+justify-content: center;
+
+flex-wrap: wrap;
+
+gap: 20px;
+
+}
+
+.project {
+
+background: white;
+
+padding: 20px;
+
+width: 250px;
+
+border-radius: 10px;
+
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+.project h3 {
+
+margin-bottom: 10px;
+
+}
+
+.project p {
+
+font-size: 14px;
+
+margin-bottom: 15px;
+
+}
+
+.project button {
+
+background: #0072ff;
+
+color: white;
+
+padding: 8px 12px;
+
+border: none;
+
+margin: 5px;
+
+border-radius: 6px;
+
+cursor: pointer;
+
+}
+
+/* Contact Section */
+
+.contact {
+
+text-align: center;
+
+padding: 40px 20px;
+
+}
+
+.contact form {
+
+max-width: 500px;
+
+margin: auto;
+
+}
+
+.contact input,
+
+.contact textarea {
+
+width: 100%;
+
+padding: 12px;
+
+margin: 10px 0;
+
+border-radius: 5px;
+
+border: 1px solid #ccc;
+
+}
+
+.contact button {
+
+background: green;
+
+color: white;
+
+padding: 12px 20px;
+
+border: none;
+
+border-radius: 5px;
+
+cursor: pointer;
+
+}
+
+footer {
+
+text-align: center;
+
+padding: 20px;
+
+background: #222;
+
+color: white;
+
+margin-top: 30px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<h1>My Portfolio</h1>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#projects">Projects</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<!-- Your photo as profile picture --><a href="https://ibb.co/HfMQgBwK"><img src="https://i.ibb.co/7dTFyjMS/sree.jpg" alt="sree" border="0"></a>
+
+<h1>Hello, I'm Sree Devi.G</h1>
+
+<p>Web Developer | Designer | Student</p>
+
+<button>View My Work</button>
+
+</section>
+
+<!-- About Section -->
+
+<section id="about" class="about">
+
+<h2>About Me</h2>
+
+<p>
+
+I am passionate about building creative websites using HTML, CSS, and JavaScript.
+
+This digital portfolio is a showcase of my skills, projects, and achievements.
+
+</p>
+
+</section>
+
+<!-- Projects Section -->
+
+<section id="projects" class="projects">
+
+<h2>My Projects</h2>
+
+<div class="project-list">
+
+<div class="project">
+
+<h3>Personal Portfolio</h3>
+
+<p>A personal website to showcase my skills, projects, and contact details.</p>
+
+<button>View Demo</button>
+
+<button>View Code</button>
+
+</div>
+
+<div class="project">
+
+<h3>Weather App</h3>
+
+<p>Real-time weather application using OpenWeather API and JavaScript.</p>
+
+<button>View Demo</button>
+
+<button>View Code</button>
+
+</div>
+
+<div class="project">
+
+<h3>Online Quiz</h3>
+
+<p>A quiz app with multiple-choice questions and score tracking.</p>
+
+<button>View Demo</button>
+
+<button>View Code</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact Section -->
+
+<section id="contact" class="contact">
+
+<h2>Contact Me</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+© 2025 Sree Devi| All Rights Reserved
+
+</footer>
+
+</body>
+
+</html>
